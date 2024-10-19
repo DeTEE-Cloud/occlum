@@ -27,6 +27,7 @@ int32_t dcap_verify_quote(void *handle,
                           uint32_t supplemental_data_size,
                           uint8_t *supplemental_data);
 
+int32_t dcap_generate_key(void *handle, sgx_key_128bit_t *key, const sgx_key_request_t *key_request);
 
 void dcap_quote_close(void *handle);
 
