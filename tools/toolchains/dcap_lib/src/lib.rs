@@ -78,6 +78,7 @@ pub extern "C" fn dcap_verify_quote(
     dcap.verify_quote(&mut verify_arg).unwrap_or(-1)
 }
 
+/*
 #[no_mangle]
 pub extern "C" fn dcap_generate_key(
     handle: *mut c_void,
@@ -97,6 +98,7 @@ pub extern "C" fn dcap_generate_key(
 
     dcap.generate_key(&mut key_arg).unwrap_or(-1)
 }
+ */
 
 #[no_mangle]
 pub extern "C" fn dcap_quote_close(handle: *mut c_void) {
